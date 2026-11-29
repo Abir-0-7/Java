@@ -136,15 +136,12 @@ class ReportService {
             throw new IllegalArgumentException("Document name is required");
         }
 
-        if (content == null || content.isBlank()) {
-            throw new IllegalArgumentException("Document content is required");
-        }
+        return exporter.export(documentName, content);
 
-        return "JSON export completed: " + documentName;
     }
 }
 
-public class DocumentExportSystem{
+public class DocumentExportSystem {
     public static void main(String[] args) {
         String documentName = "StudentReport";
         String content = "Student: Alice, Score: 95";
