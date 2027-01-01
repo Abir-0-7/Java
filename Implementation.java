@@ -41,7 +41,7 @@ class Stack
         // 1. Remove and return the top character.
         // 2. Update popOperations.
         if(isEmpty()) return'\0';
-        popOperations--;
+        popOperations++;
         return arr[top--];
         
 
